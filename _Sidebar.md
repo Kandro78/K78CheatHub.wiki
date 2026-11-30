@@ -1,0 +1,5 @@
+- [[Home]]
+- [[Troubleshooting]]
+- [[Cheat lists|Cheat-lists]]
+- [README](https://github.com/Kandro78/K78CheatHub#readme)
+- [Releases](https://github.com/Kandro78/K78CheatHub/releases)
