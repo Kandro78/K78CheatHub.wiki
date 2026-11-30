@@ -21,7 +21,7 @@ What the hub can do in each game. For the games with their own page the list is 
 - [[The Settlers 4: History Edition|Cheats-The-Settlers-4-History-Edition]] (23 cheats)
 - [[Skyrim Special Edition|Cheats-Skyrim-Special-Edition]] (69 cheats)
 - Slay the Spire 2: same cheats as the [cheat menu mod](https://www.nexusmods.com/slaythespire2/mods/1568)
-- Terraria (no list yet)
+- [[Terraria|Cheats-Terraria]] (35 cheats)
 - Total War: WARHAMMER III: same cheats as the [cheat menu mod](https://www.nexusmods.com/totalwarwarhammer3/mods/424)
 - Underrail: same cheats as the [cheat menu mod](https://www.nexusmods.com/underrailexpedition/mods/41)
 - Vampire Survivors, Vampire Crawlers: same cheats as the mods, [Vampire Survivors](https://www.nexusmods.com/vampiresurvivors/mods/131), [Vampire Crawlers](https://www.nexusmods.com/vampirecrawlerstheturbowildcardfromvampiresurvivors/mods/13)
