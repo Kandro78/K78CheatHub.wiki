@@ -15,6 +15,7 @@ Everything the hub shows for Cyberpunk 2077, by tab. Generated from K78 Cheat Hu
 - Faster movement (on/off)
 - Double jump (on/off)
 - Ignore cyberware capacity (on/off)
+- Double XP (on/off)
 
 ## Character
 
@@ -30,9 +31,13 @@ Everything the hub shows for Cyberpunk 2077, by tab. Generated from K78 Cheat Hu
 - +1 Headhunter (button)
 - Max all skills (button)
 - Refund all perks and attributes (button)
+- Free crafting and upgrades (on/off)
 
 ## Combat
 
+- One-hit kills (on/off)
+- Deal 5x damage (on/off)
+- Take half damage (on/off)
 - Infinite ammo (on/off)
 - No recoil or spread (on/off)
 - Longer breach timer (on/off)

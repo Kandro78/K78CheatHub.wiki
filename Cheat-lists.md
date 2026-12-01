@@ -1,11 +1,11 @@
 What the hub can do in each game. For the games with their own page the list is generated from the hub itself at each release. The others run my cheat menu mod's own code, so they have the cheats listed on that mod's Nexus page (minus the menu's own settings).
 
 - The Binding of Isaac: Repentance+: same cheats as the [cheat menu mod](https://www.nexusmods.com/thebindingofisaacrebirth/mods/143)
-- [[Cyberpunk 2077|Cheats-Cyberpunk-2077]] (45 cheats)
+- [[Cyberpunk 2077|Cheats-Cyberpunk-2077]] (50 cheats)
 - [[Dragon Age: Origins - Ultimate Edition|Cheats-Dragon-Age-Origins-Ultimate-Edition]] (26 cheats)
 - The Elder Scrolls IV: Oblivion Remastered: same cheats as the [cheat menu mod](https://www.nexusmods.com/oblivionremastered/mods/5825)
 - [[Enderal Special Edition|Cheats-Enderal-Special-Edition]] (27 cheats)
-- [[Europa Universalis IV|Cheats-Europa-Universalis-IV]] (10 cheats)
+- [[Europa Universalis IV|Cheats-Europa-Universalis-IV]] (69 cheats)
 - [[Fallout 3|Cheats-Fallout-3]] (46 cheats)
 - [[Fallout 4|Cheats-Fallout-4]] (37 cheats)
 - [[Fallout: New Vegas|Cheats-Fallout-New-Vegas]] (53 cheats)
@@ -14,7 +14,7 @@ What the hub can do in each game. For the games with their own page the list is 
 - Hades: same cheats as the [cheat menu mod](https://www.nexusmods.com/hades/mods/251)
 - Hades II: same cheats as the [cheat menu mod](https://www.nexusmods.com/hades2/mods/145)
 - [[Kenshi|Cheats-Kenshi]] (89 cheats)
-- [[Kingdom Come: Deliverance I and II|Cheats-Kingdom-Come-Deliverance-I-and-II]] (10 cheats)
+- [[Kingdom Come: Deliverance I and II|Cheats-Kingdom-Come-Deliverance-I-and-II]] (35 cheats)
 - Magicraft: same cheats as the [cheat menu mod](https://www.nexusmods.com/magicraft/mods/3)
 - Mount & Blade II: Bannerlord: same cheats as the [cheat menu mod](https://www.nexusmods.com/mountandblade2bannerlord/mods/14185)
 - Project Zomboid: same cheats as the [cheat menu mod](https://www.nexusmods.com/projectzomboid/mods/477)
@@ -25,4 +25,4 @@ What the hub can do in each game. For the games with their own page the list is 
 - Total War: WARHAMMER III: same cheats as the [cheat menu mod](https://www.nexusmods.com/totalwarwarhammer3/mods/424)
 - Underrail: same cheats as the [cheat menu mod](https://www.nexusmods.com/underrailexpedition/mods/41)
 - Vampire Survivors, Vampire Crawlers: same cheats as the mods, [Vampire Survivors](https://www.nexusmods.com/vampiresurvivors/mods/131), [Vampire Crawlers](https://www.nexusmods.com/vampirecrawlerstheturbowildcardfromvampiresurvivors/mods/13)
-- [[The Witcher 3|Cheats-The-Witcher-3]] (15 cheats)
+- [[The Witcher 3|Cheats-The-Witcher-3]] (36 cheats)

@@ -26,6 +26,42 @@ Everything the hub shows for The Witcher 3, by tab. Generated from K78 Cheat Hub
 - Skip hours (button)
 - Game speed (number)
 
+## Player
+
+- Heavy hits (on/off)
+- Always critical hit (on/off)
+- Unlimited bombs (on/off)
+- Unlimited bolts (on/off)
+- Infinite horse stamina (on/off)
+- Fill adrenaline (button)
+- Cat vision (button)
+
+## Looks
+
+- Beard (button)
+- Neck tattoo (button)
+
+## Inventory
+
+- Add an item pack (button)
+- Learn recipes (button)
+
+## World
+
+- Weather (button)
+- Fast travel from anywhere (button)
+- Show all signposts (button)
+- Show all map markers (button)
+- Travel to a region (button)
+- Teleport to map position (button)
+- Where am I? (button)
+- Spawn creature (button)
+- Win the Gwent match (button)
+
+## Character
+
+- Unlock glossary (button)
+
 ## Debug
 
 - Console command (button)
