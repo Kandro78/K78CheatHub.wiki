@@ -45,6 +45,8 @@ Everything the hub shows for Kingdom Come: Deliverance I and II, by tab. Generat
 - Weather (button)
 - Where am I? (button)
 - Teleport to position (button)
+- Save current position (button)
+- Saved positions (pick from a list)
 - Teleport to town (button)
 - Teleport to map marker (button)
 - Unlock door or chest (button)

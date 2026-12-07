@@ -44,6 +44,8 @@ Everything the hub shows for Fallout 4, by tab. Generated from K78 Cheat Hub's F
 - Year (number)
 - Weather (button)
 - Teleport (pick from a list)
+- Save current position (button)
+- Saved positions (pick from a list)
 
 ## Tweaks
 

@@ -21,6 +21,8 @@ Everything the hub shows for Enderal Special Edition, by tab. Generated from K78
 - Kill nearby enemies (button)
 - Restore and cure (button)
 - Clear bounty (button)
+- Save current position (button)
+- Saved positions (pick from a list)
 
 ## Items
 

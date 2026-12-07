@@ -58,6 +58,8 @@ Everything the hub shows for Cyberpunk 2077, by tab. Generated from K78 Cheat Hu
 - Clear wanted level (button)
 - No police (on/off)
 - Teleport to map marker (button)
+- Save current position (button)
+- Saved positions (pick from a list)
 - +1 hour (button)
 - Skip to morning (8:00) (button)
 - Skip to night (22:00) (button)

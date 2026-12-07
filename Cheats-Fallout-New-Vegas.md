@@ -41,6 +41,8 @@ Everything the hub shows for Fallout: New Vegas, by tab. Generated from K78 Chea
 ## World
 
 - Teleport (pick from a list)
+- Save current position (button)
+- Saved positions (pick from a list)
 - Spawn people and creatures (pick from a list)
 - Remove everything you spawned (button)
 - Show all map markers (button)

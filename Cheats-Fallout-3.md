@@ -32,6 +32,8 @@ Everything the hub shows for Fallout 3, by tab. Generated from K78 Cheat Hub's F
 ## World
 
 - Teleport (pick from a list)
+- Save current position (button)
+- Saved positions (pick from a list)
 - Spawn people and creatures (pick from a list)
 - Remove everything you spawned (button)
 - Show all map markers (button)

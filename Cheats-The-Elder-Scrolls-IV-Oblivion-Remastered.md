@@ -76,6 +76,8 @@ Everything the hub shows for The Elder Scrolls IV: Oblivion Remastered, by tab. 
 
 - Teleport (pick from a list)
 - Move to the quest target (button)
+- Save current position (button)
+- Saved positions (pick from a list)
 - Reveal all map markers (button)
 - Hour (number)
 - Time scale (number)
