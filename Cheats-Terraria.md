@@ -33,7 +33,6 @@ Everything the hub shows for Terraria, by tab. Generated from K78 Cheat Hub's Te
 - Enemy spawns (number)
 - Teleport to cursor (button)
 - Save spot (button)
-- Go to spot (button)
 - Reveal map (saved) (button)
 
 ## Combat

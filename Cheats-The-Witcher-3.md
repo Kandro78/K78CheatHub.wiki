@@ -18,7 +18,7 @@ Everything the hub shows for The Witcher 3, by tab. Generated from K78 Cheat Hub
 ## Inventory
 
 - Crowns (button)
-- Add item (button)
+- Add item (pick from a list)
 
 ## World
 
@@ -55,7 +55,7 @@ Everything the hub shows for The Witcher 3, by tab. Generated from K78 Cheat Hub
 - Travel to a region (button)
 - Teleport to map position (button)
 - Where am I? (button)
-- Spawn creature (button)
+- Spawn creature (pick from a list)
 - Win the Gwent match (button)
 
 ## Character

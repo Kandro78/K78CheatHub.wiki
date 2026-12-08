@@ -116,6 +116,8 @@ Everything the hub shows for Kenshi, by tab. Generated from K78 Cheat Hub's Kens
 ## Spawn items
 
 - Spawn items (selected) (pick from a list)
+- Weapon manufacturer (pick from a list)
+- Weapon model (pick from a list)
 - Spawn weapons (selected) (pick from a list)
 
 ## Spawn squad
