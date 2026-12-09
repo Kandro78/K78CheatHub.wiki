@@ -2,6 +2,8 @@ What the hub can do in each game. For the games with their own page the list is 
 
 - The Binding of Isaac: Repentance+: same cheats as the [cheat menu mod](https://www.nexusmods.com/thebindingofisaacrebirth/mods/143)
 - [[Cyberpunk 2077|Cheats-Cyberpunk-2077]] (52 cheats)
+- [[Dark Souls II: Scholar of the First Sin|Cheats-Dark-Souls-II-Scholar-of-the-First-Sin]] (48 cheats)
+- [[Dark Souls III|Cheats-Dark-Souls-III]] (32 cheats)
 - [[Dragon Age: Origins - Ultimate Edition|Cheats-Dragon-Age-Origins-Ultimate-Edition]] (26 cheats)
 - [[The Elder Scrolls IV: Oblivion Remastered|Cheats-The-Elder-Scrolls-IV-Oblivion-Remastered]] (92 cheats)
 - [[Enderal Special Edition|Cheats-Enderal-Special-Edition]] (29 cheats)
