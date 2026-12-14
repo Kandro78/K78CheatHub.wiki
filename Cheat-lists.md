@@ -21,7 +21,7 @@ What the hub can do in each game. For the games with their own page the list is 
 - Mount & Blade II: Bannerlord: same cheats as the [cheat menu mod](https://www.nexusmods.com/mountandblade2bannerlord/mods/14185)
 - Project Zomboid: same cheats as the [cheat menu mod](https://www.nexusmods.com/projectzomboid/mods/477)
 - [[The Settlers 4: History Edition|Cheats-The-Settlers-4-History-Edition]] (23 cheats)
-- [[Skyrim Special Edition|Cheats-Skyrim-Special-Edition]] (92 cheats)
+- [[Skyrim Special Edition|Cheats-Skyrim-Special-Edition]] (165 cheats)
 - Slay the Spire 2: same cheats as the [cheat menu mod](https://www.nexusmods.com/slaythespire2/mods/1568)
 - Tainted Grail: The Fall of Avalon: same cheats as the [cheat menu mod](https://www.nexusmods.com/taintedgrailthefallofavalon/mods/420)
 - [[Terraria|Cheats-Terraria]] (34 cheats)
