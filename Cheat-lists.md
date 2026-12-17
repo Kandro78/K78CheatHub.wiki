@@ -17,6 +17,7 @@ What the hub can do in each game. For the games with their own page the list is 
 - Hades II: same cheats as the [cheat menu mod](https://www.nexusmods.com/hades2/mods/145)
 - [[Kenshi|Cheats-Kenshi]] (91 cheats)
 - [[Kingdom Come: Deliverance I and II|Cheats-Kingdom-Come-Deliverance-I-and-II]] (37 cheats)
+- Lords of the Fallen (2023): same cheats as the [cheat menu mod](https://www.nexusmods.com/lordsofthefallen2023/mods/135)
 - Magicraft: same cheats as the [cheat menu mod](https://www.nexusmods.com/magicraft/mods/3)
 - Mount & Blade II: Bannerlord: same cheats as the [cheat menu mod](https://www.nexusmods.com/mountandblade2bannerlord/mods/14185)
 - Project Zomboid: same cheats as the [cheat menu mod](https://www.nexusmods.com/projectzomboid/mods/477)
