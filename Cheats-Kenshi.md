@@ -15,9 +15,6 @@ Everything the hub shows for Kenshi, by tab. Generated from K78 Cheat Hub's Kens
 - Perfect stealth (squad) (on/off)
 - Weightless items (squad) (on/off)
 - Infinite consumables (squad) (on/off)
-- Move speed (squad) (number)
-- Damage (squad) (number)
-- Skill XP (squad) (number)
 - XP per skill (pick from a list)
 - Restore lost limbs (button)
 - Wake up squad (button)
@@ -46,20 +43,25 @@ Everything the hub shows for Kenshi, by tab. Generated from K78 Cheat Hub's Kens
 
 ## Base and research
 
-- Construction speed (number)
-- Production speed (number)
-- Research speed (number)
 - Instant research (on/off)
 - Free research (no artifacts) (on/off)
 - Learn all blueprints (button)
+- Learn one research (pick from a list)
 - Free construction (no materials) (on/off)
 - Generators: full power, no fuel (on/off)
 - Fill storages near camera (button)
 - Finish buildings near camera (button)
 - Grow farms near camera (button)
 
-## Game rules
+## Balance
 
+- Damage (squad) (number)
+- Damage taken (squad) (number)
+- Move speed (squad) (number)
+- Skill XP (squad) (number)
+- Construction speed (number)
+- Production speed (number)
+- Research speed (number)
 - Bleeding (number)
 - Blood recovery (number)
 - Wound healing (number)
@@ -68,6 +70,7 @@ Everything the hub shows for Kenshi, by tab. Generated from K78 Cheat Hub's Kens
 - Item prices (number)
 - Carry weight (number)
 - Prison time (number)
+- Presets (pick from a list)
 
 ## World and travel
 
@@ -78,11 +81,13 @@ Everything the hub shows for Kenshi, by tab. Generated from K78 Cheat Hub's Kens
 - Skip to night (21:00) (button)
 - Next weather here (button)
 - Unlock doors near camera (button)
+- Saved spots (selected) (pick from a list)
 
 ## Experimental
 
 - Next season here (button)
 - Set time to hour (button)
+- Freeze time of day (on/off)
 - Remove every NPC's limbs (button)
 - Take over town of selected (button)
 - Town alarm on (selected) (button)
