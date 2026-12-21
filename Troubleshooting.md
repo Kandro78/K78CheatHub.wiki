@@ -41,7 +41,9 @@ If it still does nothing, open an issue with the logs and say which cheat.
 
 ## Antivirus warnings
 
-The hub loads code into a running game and changes its memory. That's what every trainer does, and some antivirus programs flag it. If yours blocks or deletes files, add an exception for the hub's folder.
+K78 Cheat Hub uses Injector.exe and Injector64.exe to load game modules into running games. Some antivirus programs flag these files.
+
+If your antivirus blocks a file, leave it blocked and keep protection enabled. Check the release notes for updates. A matching SHA-256 checksum confirms you have the published file. It doesn't establish that the file is safe to run.
 
 Each release lists its SHA-256 and a VirusTotal link. The release zips get 1 detection out of about 66 engines, from Bkav Pro only. Single modules inside get 1 or 2 from small machine-learning engines (Bkav, Cynet, SecureAge). None of the big vendors flag it. I reported these as false positives to all three on 30 November 2026.
 
