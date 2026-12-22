@@ -19,6 +19,7 @@ Everything the hub shows for Dragon Age: Origins - Ultimate Edition, by tab. Gen
 - Heal the party (button)
 - Remove injuries (button)
 - Unlimited potions and ammunition (on/off)
+- Unlimited ammunition only (on/off)
 - Companion approval (pick from a list)
 
 ## Combat

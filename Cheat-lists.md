@@ -4,7 +4,7 @@ What the hub can do in each game. For the games with their own page the list is 
 - [[Cyberpunk 2077|Cheats-Cyberpunk-2077]] (52 cheats)
 - [[Dark Souls II: Scholar of the First Sin|Cheats-Dark-Souls-II-Scholar-of-the-First-Sin]] (48 cheats)
 - [[Dark Souls III|Cheats-Dark-Souls-III]] (62 cheats)
-- [[Dragon Age: Origins - Ultimate Edition|Cheats-Dragon-Age-Origins-Ultimate-Edition]] (26 cheats)
+- [[Dragon Age: Origins - Ultimate Edition|Cheats-Dragon-Age-Origins-Ultimate-Edition]] (27 cheats)
 - [[The Elder Scrolls IV: Oblivion Remastered|Cheats-The-Elder-Scrolls-IV-Oblivion-Remastered]] (92 cheats)
 - [[Enderal Special Edition|Cheats-Enderal-Special-Edition]] (29 cheats)
 - [[Europa Universalis IV|Cheats-Europa-Universalis-IV]] (69 cheats)
